@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Peurpify</title>
+<style>
+body{
+background:#0f0f0f;
+color:white;
+font-family:Arial;
+text-align:center;
+margin-top:100px;
+}
+
+h1{
+font-size:60px;
+}
+
+p{
+font-size:20px;
+color:#aaa;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Peurpify</h1>
+<p>Minecraft Skript Developer</p>
+
+</body>
+</html>
